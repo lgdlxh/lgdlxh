@@ -10,7 +10,7 @@
 
 | 仓库 | 是什么 | 主要语言 |
 |---|---|---|
-| [**zindi-financial-stress-prediction**](https://github.com/lgdlxh/zindi-financial-stress-prediction) | Zindi Financial Stress Prediction：完整方案与复盘 | Python |
+| [**zindi-financial-stress-prediction**](https://github.com/lgdlxh/zindi-financial-stress-prediction) | Zindi Financial Stress Prediction：结构 probit + 残差修正的赛后复盘（Public 0.7445） | Markdown |
 | [**zindi-genai-for-good-cities**](https://github.com/lgdlxh/zindi-genai-for-good-cities) | GenAI for Good · Cities：600 道市政问答的检索与证据定位流水线 | Python |
 | [**readmit-30**](https://github.com/lgdlxh/readmit-30) | READMIT-30：30 天再入院风险分层基准（任务定义 / 数据卡 / 基线） | Python |
 | [**ai-competitions**](https://github.com/lgdlxh/ai-competitions) | Zindi / 天池 竞赛战绩总表与方法复盘 | Markdown |
