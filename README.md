@@ -1,5 +1,10 @@
 # 李叙翰 · Xuhan Li
 
+[![Website](https://img.shields.io/badge/Website-lgdlxh.github.io-2f6f4e?logo=githubpages&logoColor=white)](https://lgdlxh.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-lgdlxh-1f6feb?logo=github&logoColor=white)](https://github.com/lgdlxh)
+[![Email](https://img.shields.io/badge/Email-2129210062%40qq.com-8957e5?logo=maildotru&logoColor=white)](mailto:2129210062@qq.com)
+![Location](https://img.shields.io/badge/Shenzhen-China-6e7781?logo=googlemaps&logoColor=white)
+
 **南方科技大学 2026 级 · 树礼书院 · 深圳**
 
 方向：**数据科学 / 机器学习 / 应用 AI**。喜欢把真实赛题做成「数据 → 建模 → 验证 → 可提交」的端到端方案。
