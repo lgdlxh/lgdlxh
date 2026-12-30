@@ -8,12 +8,12 @@
 
 I build reliable machine learning systems and study how AI behaves under real-world constraints: leakage-free validation, calibrated probabilities, traceable evidence, and reproducible experiments.
 
-[![Website](https://img.shields.io/badge/Website-lgdlxh.github.io-2f6f4e?logo=githubpages&logoColor=white)](https://lgdlxh.github.io)
+[![Website](https://img.shields.io/badge/Website-lgdlxh.github.io-2f6f4e?logo=githubpages&logoColor=white)](https://lgdlxh.github.io/en/)
 [![GitHub](https://img.shields.io/badge/GitHub-lgdlxh-1f6feb?logo=github&logoColor=white)](https://github.com/lgdlxh)
 [![Email](https://img.shields.io/badge/Email-2129210062%40qq.com-8957e5?logo=maildotru&logoColor=white)](mailto:2129210062@qq.com)
 ![Location](https://img.shields.io/badge/Shenzhen-China-6e7781?logo=googlemaps&logoColor=white)
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [Chinese site](https://lgdlxh.github.io/)
 
 ---
 
@@ -69,7 +69,7 @@ Full method summaries: [**ai-competitions**](https://github.com/lgdlxh/ai-compet
 
 ## 📫 Contact
 
-- **Website:** [lgdlxh.github.io](https://lgdlxh.github.io)
+- **Website:** [lgdlxh.github.io/en](https://lgdlxh.github.io/en/) (Chinese: [lgdlxh.github.io](https://lgdlxh.github.io/))
 - **Email:** [2129210062@qq.com](mailto:2129210062@qq.com)
 - **GitHub:** [@lgdlxh](https://github.com/lgdlxh)
 

@@ -69,7 +69,7 @@
 
 ## 📫 联系
 
-- **个人站：** [lgdlxh.github.io](https://lgdlxh.github.io)
+- **个人站：** [lgdlxh.github.io](https://lgdlxh.github.io)（[English site](https://lgdlxh.github.io/en/)）
 - **Email：** [2129210062@qq.com](mailto:2129210062@qq.com)
 - **GitHub：** [@lgdlxh](https://github.com/lgdlxh)
 
