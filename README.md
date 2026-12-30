@@ -59,7 +59,7 @@ Full method summaries: [**ai-competitions**](https://github.com/lgdlxh/ai-compet
 
 ## 🌱 Beyond Academics
 
-Outside coursework, I enjoy building small projects just for fun — like [2048-minimal](https://lgdlxh.github.io/2048-minimal/) — and experimenting with AI tools. I like learning by making: write a small simulation or game, test it, then explain what happened.
+Outside of academics, I enjoy hiking, playing Minecraft, experimenting with AI tools, and building small projects just for fun — like [2048-minimal](https://lgdlxh.github.io/2048-minimal/). I like learning by making: write a small simulation or game, test it, then explain what happened.
 
 ## 🛠 Tech Stack
 
