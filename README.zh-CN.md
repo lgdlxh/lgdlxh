@@ -1,60 +1,65 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Xuhan Li — Machine Learning, Data Science, Applied AI" width="100%">
+  <img src="assets/banner.svg" alt="Xuhan Li — Microelectronics, Scientific Computing, Artificial Intelligence" width="100%">
 </p>
 
 # 李叙翰 · Xuhan Li
 
-**南方科技大学 2026 级 · 树礼书院 · 深圳**
+**南方科技大学 2026 级本科生 · 树礼书院 · 深圳**
 
-专注**可靠机器学习、统计建模、信息检索与证据驱动的 AI 应用**：把真实赛题做成「数据 → 建模 → 验证 → 可复现交付」的端到端方案。
+我是南方科技大学的一名本科生，对微电子与集成电路有着浓厚的兴趣。课余时间，我喜欢探索机器学习、数学建模，以及出于好奇心动手创造一些有趣的东西。
 
 [![Website](https://img.shields.io/badge/Website-lgdlxh.github.io-2f6f4e?logo=githubpages&logoColor=white)](https://lgdlxh.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-lgdlxh-1f6feb?logo=github&logoColor=white)](https://github.com/lgdlxh)
 [![Email](https://img.shields.io/badge/Email-2129210062%40qq.com-8957e5?logo=maildotru&logoColor=white)](mailto:2129210062@qq.com)
 ![Location](https://img.shields.io/badge/Shenzhen-China-6e7781?logo=googlemaps&logoColor=white)
 
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文** · [English site](https://lgdlxh.github.io/en/)
 
 ---
 
 ## 🔬 关于我
 
-- **方向：** 可靠机器学习、统计建模、信息检索、证据驱动的 LLM 应用。
-- **习惯：** 先看评测协议——审泄漏、看校准、报不确定性，再谈榜单分数。
-- **背景：** 南方科技大学 2026 级，树礼书院，深圳。
+- **兴趣方向：** 微电子与集成电路——正在打半导体物理、器件与电路的基础。
+- **课余兴趣：** 机器学习、统计建模、信息检索与可复现实验。
+- **背景：** 南方科技大学 2026 级本科生，树礼书院，深圳。
 
 ## ⭐ 代表项目
 
-| 项目 | 展示什么 |
+| 项目 | 亮点 |
 |---|---|
-| [**zindi-financial-stress-prediction**](https://github.com/lgdlxh/zindi-financial-stress-prediction) | 结构 probit + 有限队列边际化 + 残差修正；四套验证视角与配对 split 检验。Public LB **0.7445**；队内最高 **0.7464**（公开榜快照第 4）；最终锁榜 **CX22 + B38**。 |
-| [**zindi-genai-for-good-cities**](https://github.com/lgdlxh/zindi-genai-for-good-cities) | 600 道市政问答的端到端 LLM 流水线：188 个源文件 → 63 个源包 → 85 个工作块；交付 **600/600** 题、**1,886** 条证据定位、引用 **149** 个源文件、**0** 题无证据数字。 |
-| [**readmit-30**](https://github.com/lgdlxh/readmit-30) | 患者隔离的 30 天再入院基准：101,766 条原始就诊 → 99,343 条合格就诊；LightGBM + Platt 校准；AUPRC **0.2181**、Recall@10% **0.2228**、Brier Skill **0.0407**；固定容量 Top-K + 患者簇 bootstrap。 |
+| [**zindi-financial-stress-prediction**](https://github.com/lgdlxh/zindi-financial-stress-prediction) | 统计建模与稳健验证；队伍公开榜快照 **第 4**。 |
+| [**zindi-genai-for-good-cities**](https://github.com/lgdlxh/zindi-genai-for-good-cities) | 证据驱动的 AI 流水线，覆盖 **600** 道题、**1,886** 条证据记录。 |
+| [**readmit-30**](https://github.com/lgdlxh/readmit-30) | 医疗机器学习基准，**10 万+** 记录 + 患者级验证。 |
 
-### 实验亮点 · 为什么必须按患者隔离
+### 实验亮点 · 患者级隔离 vs 按行随机划分
 
-![READMIT-30 基线模型指标对比](https://raw.githubusercontent.com/lgdlxh/readmit-30/main/figures/metrics_comparison.png)
+![泄漏审计：按行随机划分 AUPRC 0.2351，按患者隔离 0.2181](https://raw.githubusercontent.com/lgdlxh/readmit-30/main/figures/leakage_split_comparison.png)
 
-在 READMIT-30 里，一条按行随机的诊断性划分会让 **35.27%** 的测试就诊来自训练集已见过的患者，并把 AUPRC 从 **0.2181**（按患者隔离）虚高到 **0.2351**。基准坚持患者组严格不重叠——泄漏出来的好看分数不是更好的模型。
+在 READMIT-30 里，按行随机划分会让 **35.27%** 的测试就诊来自训练集已见过的患者，把 AUPRC 虚高到 **0.2351**。按患者隔离切断这种身份泄漏后为 **0.2181**——相对下降 **7.8%**，这是更诚实的估计，而不是更弱的模型。
 
 ## 🏆 竞赛亮点
 
-| 赛事 | 结果（快照） | 说明 |
-|---|---|---|
-| [GenAI for Good: Cities](https://zindi.world/competitions/GenAI-for-Good-Challenge) · Zindi | **600/600** 题 · **1,886** 条证据 | IEEE HT × UNDP；看证据覆盖，不是榜单分 |
-| **Financial Stress Prediction** · Zindi | 队伍公开榜快照 **#4** · 队内最高 **0.7464** · 个人 **0.7445** | 仅公开榜快照 |
-| [TelcoRetrieve](https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) · Zindi | Public Score **0.9281** · 公开 100 题 **97%** | 进行中 |
-| [AMD Physical AI Safety](https://zindi.world/competitions/amd-global-physical-ai-safety-challenge) · Zindi | Public LB **0.8505** | 进行中 |
-| **AI4E CAD2BIM** · 天池 | 线上 **80.44** | 进行中 |
-| **AI4E PNG2SVG** · 天池 | 线上 **72.62** · 第 **78** 名 | 进行中 |
+课余 AI / 数据科学项目中的部分结果：
+
+| 赛事 | 结果（快照） |
+|---|---|
+| **Financial Stress Prediction** · Zindi | 队伍公开榜快照 **第 4** · 队内最高 **0.7464** · 个人 **0.7445** |
+| [TelcoRetrieve](https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) · Zindi | Public Score **0.9281** · 公开 100 题 **97%**（进行中） |
+| [AMD Physical AI Safety](https://zindi.world/competitions/amd-global-physical-ai-safety-challenge) · Zindi | Public LB **0.8505**（进行中） |
+| **AI4E CAD2BIM** · 天池 | 线上 **80.44**（进行中） |
+| **AI4E PNG2SVG** · 天池 | 线上 **72.62** · 第 **78** 名（进行中） |
 
 完整方法摘要见 [**ai-competitions**](https://github.com/lgdlxh/ai-competitions)。进行中的比赛只写方法与成绩，不公开代码、数据与提交文件。
 
 ## 🧪 正在探索
 
-- **决策导向的评估：** AUROC 之外的指标——AUPRC、概率校准、固定容量召回、患者簇 bootstrap 区间。
-- **检索与证据定位：** 分块、可追溯 locator、LLM 答案的数字一致性检查。
-- **稳健表格建模：** 分布偏移、公开榜噪声下的可复现验证设计。
+- **微电子基础：** 半导体物理、PN 结、MOSFET 与 CMOS 逻辑——通过课程和小型模拟建立直觉。
+- **科学计算：** 数值方法，以及解析解与数值解的对比。
+- **作为课余兴趣的 AI / 数据科学：** 证据驱动的检索、概率模型校准与可复现评估。
+
+## 🌱 课余生活
+
+课程之外，我喜欢为了好玩做点小项目——比如 [2048-minimal](https://lgdlxh.github.io/2048-minimal/)——也喜欢尝试各种 AI 工具。我更喜欢边做边学：写一个小模拟或小游戏，测试它，再解释背后发生了什么。
 
 ## 🛠 技术栈
 
@@ -73,4 +78,4 @@
 - **Email：** [2129210062@qq.com](mailto:2129210062@qq.com)
 - **GitHub：** [@lgdlxh](https://github.com/lgdlxh)
 
-*把真实赛题做成可复现的东西。*
+*出于好奇心动手创造，同时保持严谨。*
