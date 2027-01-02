@@ -10,7 +10,9 @@
 
 [![Website](https://img.shields.io/badge/Website-lgdlxh.github.io-2f6f4e?logo=githubpages&logoColor=white)](https://lgdlxh.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-lgdlxh-1f6feb?logo=github&logoColor=white)](https://github.com/lgdlxh)
-[![Email](https://img.shields.io/badge/Email-2129210062%40qq.com-8957e5?logo=maildotru&logoColor=white)](mailto:2129210062@qq.com)
+[![SUSTech Email](https://img.shields.io/badge/Email-12610702%40mail.sustech.edu.cn-2f6f4e?logo=maildotru&logoColor=white)](mailto:12610702@mail.sustech.edu.cn)
+[![Outlook](https://img.shields.io/badge/Email-lgdligoudan%40outlook.com-0078d4?logo=maildotru&logoColor=white)](mailto:lgdligoudan@outlook.com)
+[![QQ Email](https://img.shields.io/badge/Email-2129210062%40qq.com-8957e5?logo=maildotru&logoColor=white)](mailto:2129210062@qq.com)
 ![Location](https://img.shields.io/badge/Shenzhen-China-6e7781?logo=googlemaps&logoColor=white)
 
 [English](README.md) · **简体中文** · [English site](https://lgdlxh.github.io/en/)
@@ -75,7 +77,7 @@
 ## 📫 联系
 
 - **个人站：** [lgdlxh.github.io](https://lgdlxh.github.io)（[English site](https://lgdlxh.github.io/en/)）
-- **Email：** [2129210062@qq.com](mailto:2129210062@qq.com)
+- **Email：** [12610702@mail.sustech.edu.cn](mailto:12610702@mail.sustech.edu.cn)（SUSTech）· [lgdligoudan@outlook.com](mailto:lgdligoudan@outlook.com) · [2129210062@qq.com](mailto:2129210062@qq.com)
 - **GitHub：** [@lgdlxh](https://github.com/lgdlxh)
 
-*出于好奇心动手创造，同时保持严谨。*
+*源于好奇，成于严谨。*
